@@ -1,0 +1,7 @@
+env/
+*.dll
+*.lib
+__pycache__/
+*.pyc
+.env
+*.env
