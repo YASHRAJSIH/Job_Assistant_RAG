@@ -42,6 +42,5 @@ Ask questions like:
 
 ## 📌 Tech Stack  
 - Python, Flask  
-- OpenAI GPT + Embeddings  
-- FAISS/Chroma (Vector DB)  
+- OpenAI GPT + Embeddings   
 - Job dataset (cleaned & preprocessed)
